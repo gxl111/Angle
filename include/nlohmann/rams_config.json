@@ -1,0 +1,12 @@
+{
+    "ID": 1,
+    "is tx": false,
+    "measurement mode": "Tilt",
+    "msg mode": "json",
+    "rotation axis": {
+        "x": 0.9998026605341673,
+        "y": 0.016975595549516904,
+        "z": -0.010318388660044845
+    }
+}
+
